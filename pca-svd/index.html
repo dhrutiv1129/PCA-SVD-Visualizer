@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PCA / SVD Visualizer</title>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/pca.css" />
+  <link rel="stylesheet" href="css/svd.css" />
+  <link rel="stylesheet" href="css/variance.css" />
+</head>
+<body>
+
+  <header class="app-header">
+    <div class="header-left">
+      <h1>PCA <span class="sep">/</span> SVD</h1>
+      <span class="header-sub">interactive visualizer</span>
+    </div>
+    <nav class="tabs">
+      <button class="tab active" data-tab="pca">PCA Explorer</button>
+      <button class="tab" data-tab="svd">SVD Decomposition</button>
+      <button class="tab" data-tab="variance">Variance Explained</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- PCA Panel -->
+    <section id="panel-pca" class="panel active">
+      <div id="pca-root"></div>
+    </section>
+
+    <!-- SVD Panel -->
+    <section id="panel-svd" class="panel">
+      <div id="svd-root"></div>
+    </section>
+
+    <!-- Variance Panel -->
+    <section id="panel-variance" class="panel">
+      <div id="variance-root"></div>
+    </section>
+  </main>
+
+  <!-- Shared math utilities -->
+  <script src="js/math.js"></script>
+  <!-- Data generators -->
+  <script src="js/data.js"></script>
+  <!-- Each panel component -->
+  <script src="js/pca.js"></script>
+  <script src="js/svd.js"></script>
+  <script src="js/variance.js"></script>
+  <!-- App shell / tab router -->
+  <script src="js/app.js"></script>
+</body>
+</html>

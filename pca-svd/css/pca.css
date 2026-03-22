@@ -1,0 +1,6 @@
+/* ─── PCA Panel ──────────────────────────────────────────────── */
+#panel-pca .panel-layout {
+  grid-template-columns: 240px 1fr;
+}
+
+/* projection lines drawn on canvas — no extra CSS needed */
