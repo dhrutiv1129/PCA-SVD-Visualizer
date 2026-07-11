@@ -2,6 +2,8 @@
 
 **TL;DR:** An interactive, in-browser tool for building intuition around PCA and SVD. Drag sliders to reshape a dataset and watch the principal components move in real time, or edit a matrix by hand and watch its singular value decomposition update live.
 
+🔗 **[Try the live app](https://options-crrmmzwtzusappq8vbcamve.streamlit.app/)**
+
 ---
 
 ## Why This Project Exists
