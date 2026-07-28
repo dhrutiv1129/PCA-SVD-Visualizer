@@ -43,3 +43,7 @@ Three linked panels, each targeting a different piece of the same underlying lin
 ## Next Steps
 
 Actively extending the visualizer with more panels and interaction modes. More to come.
+
+## AI Transparency Note: 
+
+Anthropic Claude was used extensively to accelerate frontend development, UI implementation, visual design, and graphics rendering for the interactive interface. All core mathematical logic, including the PCA eigendecomposition, SVD implementation (Jacobi eigenvalue iteration), numerical algorithms, linear algebra research, algorithm design, and computational implementation were independently designed, implemented, and validated by me. AI assisted with interface development and code organization, while the underlying mathematical models, decomposition algorithms, and educational content reflect my own work.
